@@ -1,0 +1,20 @@
+{
+  "name": "discord-gcal-integration",
+  "version": "1.0.0",
+  "description": "Sync Discord scheduled events to Google Calendar",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node get-refresh-token.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["discord", "google-calendar", "bot", "automation", "sync"],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "googleapis": "^140.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
